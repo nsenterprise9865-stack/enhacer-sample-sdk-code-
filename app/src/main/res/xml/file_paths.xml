@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- For sharing files from internal cache (enhanced images) -->
+    <cache-path name="moodify_cache" path="." />
+    <!-- For sharing files from internal files dir -->
+    <files-path name="moodify_files" path="." />
+</paths>

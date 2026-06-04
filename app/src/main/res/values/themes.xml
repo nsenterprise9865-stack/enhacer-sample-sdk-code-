@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.MagicPhotoEditor" parent="Theme.AppCompat.Light.NoActionBar" />
+
+    <!-- Style for the splash screen -->
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@android:color/black</item>
+        <item name="windowSplashScreenAnimatedIcon">@android:color/transparent</item>
+        <item name="postSplashScreenTheme">@style/Theme.MagicPhotoEditor</item>
+    </style>
+
+    <!-- Required by UCropActivity — must extend a real AppCompat theme -->
+    <style name="Theme.AppCompat.DarkActionBar" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="colorPrimary">#9B59F5</item>
+        <item name="colorPrimaryDark">#0A0A0A</item>
+        <item name="colorAccent">#9B59F5</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <!-- Fix toolbar/buttons appearing behind status bar -->
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:statusBarColor">#0A0A0A</item>
+        <item name="android:fitsSystemWindows">true</item>
+    </style>
+
+</resources>
