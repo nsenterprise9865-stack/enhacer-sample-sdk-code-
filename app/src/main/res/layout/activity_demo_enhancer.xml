@@ -60,6 +60,39 @@
             </LinearLayout>
         </FrameLayout>
 
+        <RadioGroup
+            android:id="@+id/rg_enhance_mode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="16dp"
+            android:gravity="center">
+
+            <RadioButton
+                android:id="@+id/rb_auto"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Auto"
+                android:textColor="#FFFFFF"
+                android:checked="true"
+                android:layout_marginEnd="8dp"/>
+
+            <RadioButton
+                android:id="@+id/rb_upscale"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Upscale"
+                android:textColor="#FFFFFF"
+                android:layout_marginEnd="8dp"/>
+
+            <RadioButton
+                android:id="@+id/rb_face"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Face Fix"
+                android:textColor="#FFFFFF"/>
+        </RadioGroup>
+
         <Button
             android:id="@+id/btn_enhance"
             android:layout_width="match_parent"

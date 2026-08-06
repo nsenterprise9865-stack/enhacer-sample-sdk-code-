@@ -9,6 +9,7 @@ import android.widget.Button
 import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.ProgressBar
+import android.widget.RadioGroup
 import android.widget.TextView
 import android.widget.Toast
 import androidx.activity.SystemBarStyle
@@ -31,6 +32,7 @@ class DemoEnhancerActivity : AppCompatActivity() {
     private lateinit var loadingLayout: LinearLayout
     private lateinit var progressBar: ProgressBar
     private lateinit var tvProgress: TextView
+    private lateinit var rgEnhanceMode: RadioGroup
 
     private var selectedUri: Uri? = null
 
@@ -43,6 +45,7 @@ class DemoEnhancerActivity : AppCompatActivity() {
         loadingLayout = findViewById(R.id.loading_layout)
         progressBar = findViewById(R.id.progress_bar)
         tvProgress = findViewById(R.id.tv_progress)
+        rgEnhanceMode = findViewById(R.id.rg_enhance_mode)
 
         // Retrieve the selected URI passed from MainActivity
         val uriString = intent.getStringExtra("IMAGE_URI")
@@ -90,11 +93,17 @@ class DemoEnhancerActivity : AppCompatActivity() {
                 return@launch
             }
 
+            val selectedMode = when (rgEnhanceMode.checkedRadioButtonId) {
+                R.id.rb_upscale -> FaceEnhancementHelper.EnhanceMode.UPSCALE
+                R.id.rb_face -> FaceEnhancementHelper.EnhanceMode.RESTORE_FACE
+                else -> FaceEnhancementHelper.EnhanceMode.AUTO_ENHANCE
+            }
+
             // 2. Call the SDK's headless API
             val enhancedBitmap = PhotoEnhancerSDK.processImageHeadless(
                 context = this@DemoEnhancerActivity,
                 bitmap = originalBitmap,
-                mode = FaceEnhancementHelper.EnhanceMode.AUTO_ENHANCE
+                mode = selectedMode
             ) { progress ->
                 // Update UI with download/processing progress
                 val percent = (progress * 100).toInt()
