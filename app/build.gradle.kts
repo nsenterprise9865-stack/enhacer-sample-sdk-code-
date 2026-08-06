@@ -125,7 +125,7 @@ dependencies {
     ksp(libs.room.compiler)
     
     // Remote SDK dependency
-    implementation("com.github.nsenterprise9865-stack:photoenhancer-sdk-distribution:1.0.4")
+    implementation("com.github.nsenterprise9865-stack:photoenhancer-sdk-distribution:1.0.6")
     
     // Test local SDK changes directly (Uncomment for future local testing)
     // implementation(project(":photoenhancer"))
