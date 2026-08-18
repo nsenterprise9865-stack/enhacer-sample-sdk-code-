@@ -95,7 +95,7 @@ class DemoEnhancerActivity : AppCompatActivity() {
 
             val selectedMode = when (rgEnhanceMode.checkedRadioButtonId) {
                 R.id.rb_upscale -> FaceEnhancementHelper.EnhanceMode.UPSCALE
-                R.id.rb_face -> FaceEnhancementHelper.EnhanceMode.RESTORE_FACE
+                R.id.rb_face -> FaceEnhancementHelper.EnhanceMode.RESTORE_V4
                 else -> FaceEnhancementHelper.EnhanceMode.AUTO_ENHANCE
             }
 
