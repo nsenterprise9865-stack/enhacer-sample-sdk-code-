@@ -1,4 +1,4 @@
-plugins {
+﻿plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
     alias(libs.plugins.ksp)
@@ -107,13 +107,13 @@ dependencies {
     // Background execution
     implementation(libs.androidx.work.runtime.ktx)
 
-    // AppCompat — required by UCropActivity (uses AppCompat theme)
+    // AppCompat â€” required by UCropActivity (uses AppCompat theme)
     implementation("androidx.appcompat:appcompat:1.7.0")
 
-    // ExifInterface — reads EXIF rotation from camera photos
+    // ExifInterface â€” reads EXIF rotation from camera photos
     implementation("androidx.exifinterface:exifinterface:1.3.7")
 
-    // ML Kit Face Detection — used for AI Baby face-crop blending
+    // ML Kit Face Detection â€” used for AI Baby face-crop blending
     implementation("com.google.mlkit:face-detection:16.1.7")
 
     // UCrop for interactive image cropping
@@ -125,7 +125,7 @@ dependencies {
     ksp(libs.room.compiler)
     
     // Remote SDK dependency
-    implementation("com.github.nsenterprise9865-stack:photoenhancer-sdk-distribution:1.0.6")
+    implementation("com.github.nsenterprise9865-stack:photoenhancer-sdk-distribution:1.0.7")
     
     // Test local SDK changes directly (Uncomment for future local testing)
     // implementation(project(":photoenhancer"))
